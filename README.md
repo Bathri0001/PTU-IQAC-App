@@ -11,14 +11,10 @@ An official Android application for the **Puducherry Technological University (P
 - **Role-Based Access**: Secure login for Admins and Faculty to manage content.
 
 ## 🛠 Tech Stack
-- **Language**: Java
+- **Language**: Java, XML
 - **Architecture**: MVVM
 - **Database**: Room (Local), Firebase Realtime Database (Cloud)
 - **UI Component**: Material Design 3, ViewBinding
 - **Navigation**: Jetpack Navigation Component
 
-## 📸 Screenshots
-*(Add screenshots here after uploading to GitHub)*
 
-## 📄 License
-This project is for Puducherry Technological University.
