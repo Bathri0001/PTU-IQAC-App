@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.IQACApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/ptu_red</item>
+        <item name="colorPrimaryVariant">@color/ptu_red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/ptu_gold</item>
+        <item name="colorSecondaryVariant">@color/ptu_gold_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/ptu_red_dark</item>
+
+        <item name="android:windowBackground">@color/background_light</item>
+    </style>
+
+    <style name="Theme.IQACApp" parent="Base.Theme.IQACApp" />
+
+    <!-- Professional Styles -->
+    <style name="Widget.IQACApp.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.IQACApp.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">@color/ptu_red</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.IQACApp.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/ptu_red_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- PTU Official Color Palette (Updated to Red/Maroon) -->
+    <color name="ptu_red">#800000</color>
+    <color name="ptu_red_dark">#600000</color>
+    <color name="ptu_red_light">#FFF0F0</color>
+    <color name="ptu_gold">#FFD700</color>
+    <color name="ptu_gold_dark">#B8860B</color>
+
+    <color name="background_light">#F8F9FA</color>
+    <color name="text_primary">#212529</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="divider">#DEE2E6</color>
+
+    <!-- Semantic Colors -->
+    <color name="colorPrimary">@color/ptu_red</color>
+    <color name="colorPrimaryDark">@color/ptu_red_dark</color>
+    <color name="colorAccent">@color/ptu_gold</color>
+</resources>

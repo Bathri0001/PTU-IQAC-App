@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ptu_logo"
+            android:contentDescription="PTU Logo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Puducherry Technological University"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.IQACApp.Headline"
+            android:textColor="@color/ptu_red" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="INTERNAL QUALITY ASSURANCE CELL"
+            android:textAlignment="center"
+            android:textColor="@color/ptu_gold_dark"
+            android:textStyle="bold" />
+
+        <!-- About Section -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.IQACApp.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About PTU"
+                    android:textAppearance="@style/TextAppearance.IQACApp.Title"
+                    android:textColor="@color/ptu_red" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Puducherry Technological University (PTU) is the first state University of Union Territory of Puducherry. It seamlessly came into existence on 5th September 2020 upon the elevation of erstwhile Pondicherry Engineering College - PEC (established in the year 1985 under the 7th five-year plan) with the University status.\n\nPTU began its journey with a position of pre-eminence and rightly stands as one of the finest engineering schools offering Bachelors, Masters and Doctoral study programmes in the prominent disciplines of Engineering/Technology, Science, Management and Entrepreneurship. Highly qualified faculty, diverse student population from across the country, best-of-breed infrastructure and an expansive campus sprawling over 185.8 acres of luscious green landscape on the shores of tantalizing Bay of Bengal present a vibrant ecosystem for the pursuit of intellectual excellence. Thirty-six years on since its original inception, PTU has built a legacy for itself and stands in good stead in terms of discernible academic parameters. NIRF, MHRD, Govt. of India has ranked us in 201-300 band in the year 2024 under the category of Engineering Education. PTU alumni are spread far and wide across the globe holding eminent positions in top global Corporates, Universities and Civil Services."
+                    android:textColor="@color/text_primary"
+                    android:lineSpacingExtra="4dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Vision/Mission -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Vision &amp; Mission"
+            android:textAppearance="@style/TextAppearance.IQACApp.Title"
+            android:textColor="@color/ptu_red" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.IQACApp.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="Vision"
+                    android:textStyle="bold"
+                    android:textColor="@color/ptu_red"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="To evolve into a university of global eminence through transformative learning and research in frontier areas of engineering and technology towards developing holistic technology leaders, innovators and entrepreneurs." />
+
+                <TextView
+                    android:text="Mission"
+                    android:textStyle="bold"
+                    android:textColor="@color/ptu_red"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="• To create a conducive environment and challenging learning opportunities to shape, nurture and promote the innate scholastic capabilities of students and scholars through a socially relevant and outward-facing curriculum.\n• To establish the best-of-breed Centres of Research (CoRs) and create an ecosystem for innovation and independent thinking in multidisciplinary areas of science, engineering and technology.\n• To build synergistic partnerships with leading universities and technology corporates around shared agendas towards enabling a smooth transition for graduates from university to academia and industry.\n• To promote entrepreneurial spirit, sustainable development outlook and build strong leadership capabilities." />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Campus Facilities -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Campus Facilities"
+            android:textAppearance="@style/TextAppearance.IQACApp.Title"
+            android:textColor="@color/ptu_red" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.IQACApp.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:text="LIBRARY" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Constructed in 1994, houses over 56,000 books, research publications, science journals and e-access." android:layout_marginBottom="12dp" />
+
+                <TextView android:text="AUDITORIUM" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Marvelous construction with 800 seating capacity, acoustic engineering, and seminar halls." android:layout_marginBottom="12dp" />
+
+                <TextView android:text="HOSTELS" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3 boys’ hostels (Varali, Saranga, Charukesi) and a girls’ hostel (Tharangini) with Wi-Fi and common rooms." android:layout_marginBottom="12dp" />
+
+                <TextView android:text="T&amp;P CENTRE &amp; ATAL INCUBATION" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Training, placement drives and AIC-PECF platform for young entrepreneurs supported by AIM, Niti Aayog." android:layout_marginBottom="12dp" />
+
+                <TextView android:text="OPEN AIR THEATRE" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Spacious OAT for 500 people, perfect for DJ nights and star-lit gatherings." android:layout_marginBottom="12dp" />
+
+                <TextView android:text="DISPENSARY" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="24/7 dispensary with an ambulance and well-trained medical staff." />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Address & Contact -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Contact Us"
+            android:textAppearance="@style/TextAppearance.IQACApp.Title"
+            android:textColor="@color/ptu_red" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="East coast Road, Pillaichavady, Puducherry, 605 014.\nPhone: 0413-2655281-288\nFax: 2655101\nEmail: info@ptuniv.edu.in\n24X7 Women helpline: (0413)2655281 Ext: 347"
+            android:textColor="@color/text_primary" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_visit_website"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Open Website"
+            app:icon="@drawable/ic_home" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

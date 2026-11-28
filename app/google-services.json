@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1017324079238",
+    "firebase_url": "https://iqac-46e57-default-rtdb.firebaseio.com",
+    "project_id": "iqac-46e57",
+    "storage_bucket": "iqac-46e57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017324079238:android:082b114ce10546fd582907",
+        "android_client_info": {
+          "package_name": "com.ptuniv.iqacapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ8NNVmDwyCNZjDwrETtmMjth4uVZwUac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

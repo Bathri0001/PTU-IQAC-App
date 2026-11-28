@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background_light">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PTU Official Links"
+                android:textAppearance="@style/TextAppearance.IQACApp.Headline"
+                android:textColor="@color/ptu_red" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick access to university portals and departments"
+                android:textColor="@color/text_secondary"
+                android:layout_marginBottom="24dp" />
+
+            <!-- University Portals -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="University Portals"
+                android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.IQACApp.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_admin"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. VC Office Admin Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_home" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_coe"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. Controller of Examinations (CoE)"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_documents" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_fee"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Academic Fee Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_feedback" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_hostel"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Hostel Fee Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_home" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_exam_fee"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="5. Examination Fee Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_documents" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_ieee"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="6. IEEE-SB Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_accreditation" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_iis"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="7. IIS Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_committees" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_tnp"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="8. Training &amp; Placement (T&amp;P)"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_documents" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_alumni"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="9. Alumni Portal"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_home" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_vlab"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="10. ECE V-LAB"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_accreditation" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_link_contact"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="11. Contact Details"
+                        android:textAlignment="viewStart"
+                        app:icon="@drawable/ic_feedback" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Department Links -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Departments"
+                android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.IQACApp.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_ce"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Civil Engineering (CE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_che"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Chemical Engineering (CHE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_cse"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Computer Science &amp; Engineering (CSE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_ece"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Electronics &amp; Comm. Engineering (ECE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_eee"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Electrical &amp; Electronics Eng. (EEE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_eie"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Electronics &amp; Instrumentation (EIE)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_it"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Information Technology (IT)"
+                        android:textAlignment="viewStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_dept_me"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Mechanical Engineering (ME)"
+                        android:textAlignment="viewStart" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</layout>

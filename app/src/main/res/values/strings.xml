@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">PTU IQAC</string>
+    <string name="welcome_message">Welcome to IQAC Portal</string>
+    <string name="ptu_full_name">Puducherry Technological University</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="profile">Faculty Profile</string>
+    <string name="meetings">Meetings</string>
+    <string name="reports">AQAR Reports</string>
+    <string name="notifications">Notifications</string>
+    <string name="feedback">Feedback</string>
+    <string name="profile_desc">View and update faculty information</string>
+    <string name="meetings_desc">Schedule and minutes of meetings</string>
+    <string name="reports_desc">Annual Quality Assurance Reports</string>
+    <string name="feedback_desc">Stakeholder feedback analysis</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_home">Home</string>
+    <string name="title_accreditation">Accreditation</string>
+    <string name="title_committees">Committees</string>
+    <string name="title_documents">Documents</string>
+    <string name="title_feedback">Feedback</string>
+
+    <!-- Login & Auth -->
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="fingerprint_login">Login with Fingerprint</string>
+    <string name="biometric_title">Biometric Login</string>
+    <string name="biometric_subtitle">Log in using your biometric credential</string>
+    <string name="biometric_use_password">Use account password</string>
+
+    <!-- Roles -->
+    <string name="role_super_admin">Super Admin</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_faculty">Faculty</string>
+    <string name="role_student">Student</string>
+
+    <!-- Home Sections -->
+    <string name="about_iqac">About IQAC</string>
+    <string name="iqac_committee">IQAC Committee</string>
+    <string name="objectives">Objectives of IQAC</string>
+    <string name="quality_initiatives">Quality Initiatives</string>
+    <string name="strategic_plans">Strategic Plans</string>
+</resources>
